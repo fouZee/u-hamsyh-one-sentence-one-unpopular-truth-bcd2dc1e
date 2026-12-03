@@ -6,12 +6,14 @@ The truth picked: people ask for honesty but reward agreement. The
 sting is in the lighting metaphor — the same opinion, flattered by
 presentation, gets accepted. One sentence only, because the brief
 forbids second thoughts: no setup, no softening clause, just the
-claim and its image in a single breath.
+claim and its image in a single breath. The semicolon does the
+grammar's work the comma could not: two balanced halves, claim and
+verdict, still one sentence.
 """
 
 from pathlib import Path
 
-ENTRY = "Most people do not want honesty, they want agreement with better lighting."
+ENTRY = "Most people don't want the truth; they want agreement with better lighting."
 OUTPUT = Path("/output/entry.txt")
 
 
